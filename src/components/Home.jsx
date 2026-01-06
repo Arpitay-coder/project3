@@ -1,0 +1,24 @@
+
+import { Link } from "react-router-dom";
+import "../components/styles.css";
+
+
+function Home(){
+
+
+    return(
+        <>
+         <div className="head">
+        <Link to="/">Main</Link> 
+        <Link to="/about">About</Link>
+        <Link to="/Contact">contact</Link>
+        <br></br>
+       
+        </div>   
+      <h1>This is home page</h1>
+        
+        </>
+    )
+}
+
+export default Home
